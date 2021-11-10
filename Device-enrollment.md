@@ -21,6 +21,7 @@
    ```yaml
    ansible_hostname: <IP/host> # The SSH address for your Pi
    ansible_user: <username> # The SSH user
+   ansible_password: <password> # The SSH password, if password auth is allowed (not recommended!)
    ansible_private_key_file: <file> # The SSH identity file
    ```
 3. Invoke the SDK to provision the device, installing the relevant packages and configuration:
