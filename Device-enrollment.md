@@ -17,7 +17,7 @@
 ## Step 2: Install Edge services
 
 1. Install `python-chi-edge` and then install its dependences with `python -m chi_edge.install`.
-2. Get an _enrollment configuration file_ from the CHI@Edge operations team. This will include some credentials necessary to authorize the device to join the CHI@Edge testbed. Adapt the configuration as desired (probably you will not need to change anything.) Some useful configuration:
+2. Get an _enrollment configuration file_ from the CHI@Edge operations team. This will include some credentials necessary to authorize the device to join the CHI@Edge testbed. Adapt the configuration as desired. Most likely, you will have to include some additional configuration to inform the SDK how to reach your device on your local network:
    ```yaml
    ansible_hostname: <IP/host> # The SSH address for your Pi
    ansible_user: <username> # The SSH user
