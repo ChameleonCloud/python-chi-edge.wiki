@@ -7,12 +7,12 @@
 3. Use Raspberry Pi Imager or similar to transfer the disk image to a microSD card and install into the Pi.
 4. Power on the Pi and log in via SSH with the default user "pi", password "raspberry". The Pi should have advertised itself via mDNS to your local network as the host raspberrypi.local, but you may need to look up its IP on your router/DHCP server if not.
 5. Change the default password!
+6. Set hostname: `hostnamectl set-hostname <host>` -- this needs to be globally unique on the testbed, so we recommend naming it like `<institution>-<host_ident>`. The host identifier typically indicates what type of device it is. For example, a Raspberry Pi 4 at UChicago might be named `uc-rpi4-01`.
 
 ### Optional after first boot
 
 * Add additional SSH authorized keys to pi user
 * Install maintenance/ops packages (vim, iftop)
-* Set hostname: `hostnamectl set-hostname <host>`
 
 ## Step 2: Install Edge services
 
